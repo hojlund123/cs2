@@ -1,5 +1,1311 @@
 [
   {
+    "match-id": 2400597,
+    "url": "https://hltv.org/matches/2400597/flyquest-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FlyQuest",
+    "team2": "PARIVISION",
+    "team1-id": 12774,
+    "team2-id": 12467,
+    "team1score": 16,
+    "team2score": 14,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PARIVISION",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400596,
+    "url": "https://hltv.org/matches/2400596/natus-vincere-vs-astralis-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Natus Vincere",
+    "team2": "Astralis",
+    "team1-id": 4608,
+    "team2-id": 6665,
+    "team1score": 11,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Natus Vincere",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Astralis",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 9:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400595,
+    "url": "https://hltv.org/matches/2400595/mibr-vs-imperial-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "MIBR",
+    "team2": "Imperial",
+    "team1-id": 9215,
+    "team2-id": 11655,
+    "team1score": 16,
+    "team2score": 14,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MIBR",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Imperial",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (4:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400594,
+    "url": "https://hltv.org/matches/2400594/fut-vs-100-thieves-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FUT",
+    "team2": "100 Thieves",
+    "team1-id": 13286,
+    "team2-id": 8474,
+    "team1score": 13,
+    "team2score": 8,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FUT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "100 Thieves",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400593,
+    "url": "https://hltv.org/matches/2400593/liquid-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Liquid",
+    "team2": "Eternal Fire",
+    "team1-id": 5973,
+    "team2-id": 11251,
+    "team1score": 19,
+    "team2score": 17,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Liquid",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "17",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (7:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400592,
+    "url": "https://hltv.org/matches/2400592/1win-vs-the-mongolz-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "The MongolZ",
+    "team1-id": 10621,
+    "team2-id": 6248,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "The MongolZ",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400590,
+    "url": "https://hltv.org/matches/2400590/g2-vs-ninjas-in-pyjamas-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "G2",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 5995,
+    "team2-id": 4411,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "G2",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ninjas in Pyjamas",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400591,
+    "url": "https://hltv.org/matches/2400591/nemiga-vs-lynn-vision-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Nemiga",
+    "team2": "Lynn Vision",
+    "team1-id": 7969,
+    "team2-id": 8840,
+    "team1score": 13,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nemiga",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400589,
+    "url": "https://hltv.org/matches/2400589/mibr-vs-100-thieves-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "MIBR",
+    "team2": "100 Thieves",
+    "team1-id": 9215,
+    "team2-id": 8474,
+    "team1score": 11,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "MIBR",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "100 Thieves",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400588,
+    "url": "https://hltv.org/matches/2400588/natus-vincere-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Natus Vincere",
+    "team2": "PARIVISION",
+    "team1-id": 4608,
+    "team2-id": 12467,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PARIVISION",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400587,
+    "url": "https://hltv.org/matches/2400587/1win-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "Eternal Fire",
+    "team1-id": 10621,
+    "team2-id": 11251,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400586,
+    "url": "https://hltv.org/matches/2400586/g2-vs-liquid-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "G2",
+    "team2": "Liquid",
+    "team1-id": 5995,
+    "team2-id": 5973,
+    "team1score": 13,
+    "team2score": 8,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "G2",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Liquid",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400584,
+    "url": "https://hltv.org/matches/2400584/astralis-vs-imperial-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Astralis",
+    "team2": "Imperial",
+    "team1-id": 6665,
+    "team2-id": 11655,
+    "team1score": 13,
+    "team2score": 9,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Astralis",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Imperial",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400585,
+    "url": "https://hltv.org/matches/2400585/nemiga-vs-ninjas-in-pyjamas-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Nemiga",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 7969,
+    "team2-id": 4411,
+    "team1score": 7,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Nemiga",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ninjas in Pyjamas",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400582,
+    "url": "https://hltv.org/matches/2400582/fut-vs-flyquest-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FUT",
+    "team2": "FlyQuest",
+    "team1-id": 13286,
+    "team2-id": 12774,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FUT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FlyQuest",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400583,
+    "url": "https://hltv.org/matches/2400583/the-mongolz-vs-lynn-vision-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "The MongolZ",
+    "team2": "Lynn Vision",
+    "team1-id": 6248,
+    "team2-id": 8840,
+    "team1score": 13,
+    "team2score": 9,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "The MongolZ",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400897,
+    "url": "https://hltv.org/matches/2400897/idkname-vs-desperategirls-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-28",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "IDKName",
+    "team2": "DesperateGirls",
+    "team1-id": 13119,
+    "team2-id": 13386,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "IDKName",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DesperateGirls",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "IDKName",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DesperateGirls",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "IDKName",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DesperateGirls",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400902,
+    "url": "https://hltv.org/matches/2400902/genone-vs-pcific-exort-fiesta-series-4",
+    "date": "2026-11-28",
+    "event": "Exort Fiesta Series 4",
+    "team1": "GenOne",
+    "team2": "PCIFIC",
+    "team1-id": 11609,
+    "team2-id": 13054,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "GenOne",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "GenOne",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400812,
+    "url": "https://hltv.org/matches/2400812/mouz-nxt-vs-honvd-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MOUZ NXT",
+    "team2": "Honvéd",
+    "team1-id": 11176,
+    "team2-id": 11110,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "12",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400667,
+    "url": "https://hltv.org/matches/2400667/hype-tech-vs-baks-cct-2026-europe-series-15",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Hype Tech",
+    "team2": "BAKS",
+    "team1-id": 14147,
+    "team2-id": 11699,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BAKS",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      },
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BAKS",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BAKS",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400876,
+    "url": "https://hltv.org/matches/2400876/sinqu-vs-bojong-elisa-open-finland-season-14",
+    "date": "2026-11-28",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "SINQU",
+    "team2": "BOJONG",
+    "team1-id": 13571,
+    "team2-id": 13795,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "SINQU",
+          "score": "16",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(9:3; 3:9) (4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "SINQU",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "SINQU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400896,
+    "url": "https://hltv.org/matches/2400896/ozempeek-vs-el-macaron-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-28",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "OzemPEEK",
+    "team2": "El macaron",
+    "team1-id": 14163,
+    "team2-id": 14164,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "OzemPEEK",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "El macaron",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "OzemPEEK",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "El macaron",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "OzemPEEK",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "El macaron",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400901,
+    "url": "https://hltv.org/matches/2400901/rune-eaters-vs-ex-inox-exort-fiesta-series-4",
+    "date": "2026-11-28",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Rune Eaters",
+    "team2": "ex-INOX",
+    "team1-id": 12194,
+    "team2-id": 14116,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Rune Eaters",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-INOX",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Rune Eaters",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-INOX",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Rune Eaters",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-INOX",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400666,
+    "url": "https://hltv.org/matches/2400666/black-phoenix-vs-lunacy-cct-2026-europe-series-15",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Black Phoenix",
+    "team2": "Lunacy",
+    "team1-id": 13924,
+    "team2-id": 14124,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400811,
+    "url": "https://hltv.org/matches/2400811/walczaki-vs-megoshort-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Walczaki",
+    "team2": "megoshort",
+    "team1-id": 13808,
+    "team2-id": 11018,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Walczaki",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "megoshort",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400665,
+    "url": "https://hltv.org/matches/2400665/forze-reload-vs-leo-cct-2026-europe-series-15",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "FORZE Reload",
+    "team2": "Leo",
+    "team1-id": 12857,
+    "team2-id": 11446,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 1:8)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 8:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400900,
+    "url": "https://hltv.org/matches/2400900/kamui-vs-quazar-exort-fiesta-series-4",
+    "date": "2026-11-28",
+    "event": "Exort Fiesta Series 4",
+    "team1": "KAMUI",
+    "team2": "QUAZAR",
+    "team1-id": 14024,
+    "team2-id": 11312,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "KAMUI",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "QUAZAR",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "KAMUI",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "QUAZAR",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "KAMUI",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "QUAZAR",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400810,
+    "url": "https://hltv.org/matches/2400810/masonic-vs-azuolas-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MASONIC",
+    "team2": "Azuolas",
+    "team1-id": 10867,
+    "team2-id": 13991,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "MASONIC",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Azuolas",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400891,
+    "url": "https://hltv.org/matches/2400891/zotix-vs-encelade-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ZOTIX",
+    "team2": "ENCELADE",
+    "team1-id": 13797,
+    "team2-id": 14160,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400890,
+    "url": "https://hltv.org/matches/2400890/ex-cph-wolves-vs-encelade-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ex-CPH Wolves",
+    "team2": "ENCELADE",
+    "team1-id": 7019,
+    "team2-id": 14160,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400809,
+    "url": "https://hltv.org/matches/2400809/lunacy-vs-megoshort-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-28",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Lunacy",
+    "team2": "megoshort",
+    "team1-id": 14124,
+    "team2-id": 11018,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400887,
+    "url": "https://hltv.org/matches/2400887/genone-vs-evermore-exort-fiesta-series-4",
+    "date": "2026-11-28",
+    "event": "Exort Fiesta Series 4",
+    "team1": "GenOne",
+    "team2": "Evermore",
+    "team1-id": 11609,
+    "team2-id": 14159,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400875,
+    "url": "https://hltv.org/matches/2400875/havu-vs-bojong-elisa-open-finland-season-14",
+    "date": "2026-11-28",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "HAVU",
+    "team2": "BOJONG",
+    "team1-id": 7865,
+    "team2-id": 13795,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
     "match-id": 2400581,
     "url": "https://hltv.org/matches/2400581/m80-vs-100-thieves-pgl-major-singapore-2026-stage-1",
     "date": null,

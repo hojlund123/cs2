@@ -1,5 +1,317 @@
 [
   {
+    "match-id": 2400598,
+    "url": "https://hltv.org/matches/2400598/100-thieves-vs-nemiga-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "100 Thieves",
+    "team2": "Nemiga",
+    "team1-id": 8474,
+    "team2-id": 7969,
+    "team1score": 11,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "100 Thieves",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemiga",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400599,
+    "url": "https://hltv.org/matches/2400599/ninjas-in-pyjamas-vs-mibr-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "MIBR",
+    "team1-id": 4411,
+    "team2-id": 9215,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MIBR",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400668,
+    "url": "https://hltv.org/matches/2400668/aimclub-vs-spirit-academy-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "aimclub",
+    "team2": "Spirit Academy",
+    "team1-id": 6810,
+    "team2-id": 7900,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "aimclub",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "aimclub",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "aimclub",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (5:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400813,
+    "url": "https://hltv.org/matches/2400813/maybe-vs-lunacy-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MAYBE",
+    "team2": "Lunacy",
+    "team1-id": 13945,
+    "team2-id": 14124,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MAYBE",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "MAYBE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "MAYBE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400877,
+    "url": "https://hltv.org/matches/2400877/prestige-vs-havu-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "Prestige",
+    "team2": "HAVU",
+    "team1-id": 13159,
+    "team2-id": 7865,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Prestige",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "HAVU",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Prestige",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Prestige",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "HAVU",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400903,
+    "url": "https://hltv.org/matches/2400903/revise-vs-forze-reload-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Revise",
+    "team2": "FORZE Reload",
+    "team1-id": 13971,
+    "team2-id": 12857,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Revise",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FORZE Reload",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Revise",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FORZE Reload",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Revise",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FORZE Reload",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2400597,
     "url": "https://hltv.org/matches/2400597/flyquest-vs-parivision-pgl-major-singapore-2026-stage-2",
     "date": null,
@@ -1267,7 +1579,57 @@
     "team1-id": 7019,
     "team2-id": 14160,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "ex-CPH Wolves",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "ex-CPH Wolves",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "ex-CPH Wolves",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400809,
@@ -1279,7 +1641,57 @@
     "team1-id": 14124,
     "team2-id": 11018,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "megoshort",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lunacy",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "megoshort",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "megoshort",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400887,
@@ -1291,7 +1703,57 @@
     "team1-id": 11609,
     "team2-id": 14159,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "GenOne",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Evermore",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Evermore",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Evermore",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400875,
@@ -1303,7 +1765,57 @@
     "team1-id": 7865,
     "team2-id": 13795,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "HAVU",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HAVU",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BOJONG",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400581,

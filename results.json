@@ -1,5 +1,161 @@
 [
   {
+    "match-id": 2400701,
+    "url": "https://hltv.org/matches/2400701/fnatic-vs-brute-rog-journey-winter-2026",
+    "date": "2026-11-30",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "fnatic",
+    "team2": "BRUTE",
+    "team1-id": 4623,
+    "team2-id": 9139,
+    "team1score": 1,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "fnatic",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BRUTE",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400906,
+    "url": "https://hltv.org/matches/2400906/pcific-vs-revise-exort-fiesta-series-4",
+    "date": "2026-11-30",
+    "event": "Exort Fiesta Series 4",
+    "team1": "PCIFIC",
+    "team2": "Revise",
+    "team1-id": 13054,
+    "team2-id": 13971,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Revise",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 2:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Revise",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Revise",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400817,
+    "url": "https://hltv.org/matches/2400817/megoshort-vs-lunacy-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-30",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "megoshort",
+    "team2": "Lunacy",
+    "team1-id": 11018,
+    "team2-id": 14124,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "megoshort",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "megoshort",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "megoshort",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2400605,
     "url": "https://hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
     "date": null,

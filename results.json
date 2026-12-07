@@ -1,5 +1,719 @@
 [
   {
+    "match-id": 2401148,
+    "url": "https://hltv.org/matches/2401148/revenge-vs-penguins-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Revenge",
+    "team2": "Penguins",
+    "team1-id": 8820,
+    "team2-id": 8705,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Revenge",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Penguins",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401005,
+    "url": "https://hltv.org/matches/2401005/lag-vs-without-a-roof-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "LAG",
+    "team2": "Without a Roof",
+    "team1-id": 11955,
+    "team2-id": 6914,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Without a Roof",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "LAG",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Without a Roof",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Without a Roof",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401004,
+    "url": "https://hltv.org/matches/2401004/voca-vs-overtake-sector-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "Overtake Sector",
+    "team1-id": 13499,
+    "team2-id": 13855,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Overtake Sector",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 9:3) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Overtake Sector",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Overtake Sector",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401007,
+    "url": "https://hltv.org/matches/2401007/marsborne-vs-detonate-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Marsborne",
+    "team2": "DETONATE",
+    "team1-id": 13124,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Marsborne",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(2:10; 11:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401006,
+    "url": "https://hltv.org/matches/2401006/iowa-stormboar-vs-regain-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Iowa Stormboar",
+    "team2": "regain",
+    "team1-id": 13857,
+    "team2-id": 12554,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 1:8)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401079,
+    "url": "https://hltv.org/matches/2401079/marsborne-vs-regain-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Marsborne",
+    "team2": "regain",
+    "team1-id": 13124,
+    "team2-id": 12554,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Marsborne",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:10)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Marsborne",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "regain",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400977,
+    "url": "https://hltv.org/matches/2400977/procyon-vs-barca-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Procyon",
+    "team2": "BARCA",
+    "team1-id": 10997,
+    "team2-id": 14107,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Procyon",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Procyon",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Procyon",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(9:3; 2:10)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400975,
+    "url": "https://hltv.org/matches/2400975/pain-vs-turma-do-pagode-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "paiN",
+    "team2": "Turma do Pagode",
+    "team1-id": 4773,
+    "team2-id": 9686,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "paiN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Turma do Pagode",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "paiN",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Turma do Pagode",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "paiN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Turma do Pagode",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(12:0; 1:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400974,
+    "url": "https://hltv.org/matches/2400974/dendele-vs-shinden-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "DENDELE",
+    "team2": "ShindeN",
+    "team1-id": 13926,
+    "team2-id": 12959,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "DENDELE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "DENDELE",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "DENDELE",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 2:8)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400976,
+    "url": "https://hltv.org/matches/2400976/axorfy-vs-alka-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "AXORFY",
+    "team2": "ALKA",
+    "team1-id": 14129,
+    "team2-id": 13756,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "AXORFY",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ALKA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "AXORFY",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ALKA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(9:3; 2:10)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "AXORFY",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ALKA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400697,
+    "url": "https://hltv.org/matches/2400697/infinite-vs-unity-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "INFINITE",
+    "team2": "UNiTY",
+    "team1-id": 10823,
+    "team2-id": 12267,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "INFINITE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "INFINITE",
+          "score": "12",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "INFINITE",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400845,
+    "url": "https://hltv.org/matches/2400845/butterfly-vs-ex-rustec-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Butterfly",
+    "team2": "ex-RUSTEC",
+    "team1-id": 13908,
+    "team2-id": 13901,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Butterfly",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Butterfly",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Butterfly",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 5:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2400788,
     "url": "https://hltv.org/matches/2400788/mouz-vs-spirit-pgl-major-singapore-2026",
     "date": null,
@@ -133,7 +847,57 @@
     "team1-id": 4411,
     "team2-id": 5704,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Legacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 0:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Legacy",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "22",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Legacy",
+          "score": "18",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (10:6)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400785,

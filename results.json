@@ -1,5 +1,823 @@
 [
   {
+    "match-id": 2400791,
+    "url": "https://hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Vitality",
+    "team2": "1win",
+    "team1-id": 9565,
+    "team2-id": 10621,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Vitality",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Vitality",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 0:8)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Vitality",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "1win",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400790,
+    "url": "https://hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "FUT",
+    "team2": "Natus Vincere",
+    "team1-id": 13286,
+    "team2-id": 4608,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FUT",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FUT",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "FUT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400789,
+    "url": "https://hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "G2",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 5995,
+    "team2-id": 4411,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "G2",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ninjas in Pyjamas",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "G2",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ninjas in Pyjamas",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "G2",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ninjas in Pyjamas",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401091,
+    "url": "https://hltv.org/matches/2401091/noir-verse-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Noir Verse",
+    "team2": "Glitch",
+    "team1-id": 13877,
+    "team2-id": 14077,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Noir Verse",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 2:8)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Noir Verse",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Noir Verse",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400859,
+    "url": "https://hltv.org/matches/2400859/nuclear-tigeres-vs-butterfly-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Nuclear TigeRES",
+    "team2": "Butterfly",
+    "team1-id": 13027,
+    "team2-id": 13908,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Butterfly",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Butterfly",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Butterfly",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401013,
+    "url": "https://hltv.org/matches/2401013/lag-vs-voca-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "LAG",
+    "team2": "Voca",
+    "team1-id": 11955,
+    "team2-id": 13499,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "LAG",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Voca",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LAG",
+          "score": "15",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Voca",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (3:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400983,
+    "url": "https://hltv.org/matches/2400983/shinden-vs-dendele-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "ShindeN",
+    "team2": "DENDELE",
+    "team1-id": 12959,
+    "team2-id": 13926,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DENDELE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "ShindeN",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DENDELE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 2:8)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "ShindeN",
+          "score": "20",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DENDELE",
+          "score": "22",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (8:10)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401160,
+    "url": "https://hltv.org/matches/2401160/marsborne-vs-detonate-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Marsborne",
+    "team2": "DETONATE",
+    "team1-id": 13124,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Marsborne",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Marsborne",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401098,
+    "url": "https://hltv.org/matches/2401098/vexar-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Vexar",
+    "team2": "DONSTU",
+    "team1-id": 13761,
+    "team2-id": 13714,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Vexar",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401092,
+    "url": "https://hltv.org/matches/2401092/walczaki-vs-fire-flux-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Walczaki",
+    "team2": "Fire Flux",
+    "team1-id": 13808,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Walczaki",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400858,
+    "url": "https://hltv.org/matches/2400858/betclic-vs-ex-astral-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Betclic",
+    "team2": "ex-ASTRAL",
+    "team1-id": 12916,
+    "team2-id": 14173,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Betclic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-ASTRAL",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Betclic",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-ASTRAL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Betclic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-ASTRAL",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400857,
+    "url": "https://hltv.org/matches/2400857/envy-vs-johnny-speeds-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Envy",
+    "team2": "Johnny Speeds",
+    "team1-id": 5991,
+    "team2-id": 12604,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Johnny Speeds",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Johnny Speeds",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Envy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Johnny Speeds",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401034,
+    "url": "https://hltv.org/matches/2401034/tyloo-vs-avengers-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "TYLOO",
+    "team2": "Avengers",
+    "team1-id": 4863,
+    "team2-id": 10087,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "TYLOO",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "TYLOO",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400856,
+    "url": "https://hltv.org/matches/2400856/genone-vs-ex-rustec-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "GenOne",
+    "team2": "ex-RUSTEC",
+    "team1-id": 11609,
+    "team2-id": 13901,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400953,
+    "url": "https://hltv.org/matches/2400953/ground-zero-vs-abyssal-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Ground Zero",
+    "team2": "Abyssal",
+    "team1-id": 8536,
+    "team2-id": 13686,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401089,
+    "url": "https://hltv.org/matches/2401089/drama-vs-vexar-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Drama",
+    "team2": "Vexar",
+    "team1-id": 13704,
+    "team2-id": 13761,
+    "team1score": 1,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400855,
+    "url": "https://hltv.org/matches/2400855/acend-vs-nt-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Acend",
+    "team2": "NT",
+    "team1-id": 13518,
+    "team2-id": 14007,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401090,
+    "url": "https://hltv.org/matches/2401090/leo-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Leo",
+    "team2": "DONSTU",
+    "team1-id": 11446,
+    "team2-id": 13714,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401012,
+    "url": "https://hltv.org/matches/2401012/voca-vs-marsborne-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "Marsborne",
+    "team1-id": 13499,
+    "team2-id": 13124,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
     "match-id": 2400982,
     "url": "https://hltv.org/matches/2400982/dendele-vs-pain-esl-challenger-league-season-52-south-america-cup-4",
     "date": null,

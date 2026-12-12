@@ -1,5 +1,625 @@
 [
   {
+    "match-id": 2400792,
+    "url": "https://hltv.org/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "FURIA",
+    "team2": "Spirit",
+    "team1-id": 8297,
+    "team2-id": 7020,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FURIA",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FURIA",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "FURIA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401073,
+    "url": "https://hltv.org/matches/2401073/almost-nuts-vs-hairy-scary-bandits-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Almost Nuts",
+    "team2": "Hairy Scary Bandits",
+    "team1-id": 14167,
+    "team2-id": 14176,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401076,
+    "url": "https://hltv.org/matches/2401076/olympus-vs-new-legends-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Olympus",
+    "team2": "New Legends",
+    "team1-id": 13884,
+    "team2-id": 13990,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Olympus",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Olympus",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Olympus",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401075,
+    "url": "https://hltv.org/matches/2401075/overtake-sector-vs-nutorious-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Overtake Sector",
+    "team2": "NuTorious",
+    "team1-id": 13855,
+    "team2-id": 12973,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401074,
+    "url": "https://hltv.org/matches/2401074/lag-vs-villainous-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "LAG",
+    "team2": "Villainous",
+    "team1-id": 11955,
+    "team2-id": 11795,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400862,
+    "url": "https://hltv.org/matches/2400862/metizport-vs-donstu-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Metizport",
+    "team2": "DONSTU",
+    "team1-id": 11641,
+    "team2-id": 13714,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Metizport",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400861,
+    "url": "https://hltv.org/matches/2400861/infinite-vs-hype-tech-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "INFINITE",
+    "team2": "Hype Tech",
+    "team1-id": 10823,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "INFINITE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "INFINITE",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "15",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "INFINITE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401277,
+    "url": "https://hltv.org/matches/2401277/b8-academy-vs-oldboys-pl-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "B8 Academy",
+    "team2": "OLDBOYS PL",
+    "team1-id": 13732,
+    "team2-id": 13524,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401276,
+    "url": "https://hltv.org/matches/2401276/fire-flux-vs-jumbo-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "Fire Flux",
+    "team2": "JUMBO",
+    "team1-id": 12960,
+    "team2-id": 13238,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400860,
+    "url": "https://hltv.org/matches/2400860/unity-vs-phantom-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "UNiTY",
+    "team2": "Phantom",
+    "team1-id": 12267,
+    "team2-id": 13173,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "UNiTY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "UNiTY",
+          "score": "15",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "UNiTY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2400791,
     "url": "https://hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
     "date": null,
@@ -755,7 +1375,57 @@
     "team1-id": 11609,
     "team2-id": 13901,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "GenOne",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "GenOne",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 0:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "GenOne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400953,
@@ -767,7 +1437,57 @@
     "team1-id": 8536,
     "team2-id": 13686,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Abyssal",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Abyssal",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Abyssal",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401089,
@@ -779,7 +1499,27 @@
     "team1-id": 13704,
     "team2-id": 13761,
     "team1score": 1,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Drama",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Vexar",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400855,
@@ -791,7 +1531,57 @@
     "team1-id": 13518,
     "team2-id": 14007,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Acend",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Acend",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Acend",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401090,
@@ -803,7 +1593,57 @@
     "team1-id": 11446,
     "team2-id": 13714,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Leo",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Leo",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401012,

@@ -1,5 +1,779 @@
 [
   {
+    "match-id": 2400794,
+    "url": "https://hltv.org/matches/2400794/1win-vs-furia-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "1win",
+    "team2": "FURIA",
+    "team1-id": 10621,
+    "team2-id": 8297,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "1win",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FURIA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "1win",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FURIA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "1win",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FURIA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400793,
+    "url": "https://hltv.org/matches/2400793/g2-vs-natus-vincere-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "G2",
+    "team2": "Natus Vincere",
+    "team1-id": 5995,
+    "team2-id": 4608,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "G2",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "G2",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "G2",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401281,
+    "url": "https://hltv.org/matches/2401281/hairy-scary-bandits-vs-lag-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Hairy Scary Bandits",
+    "team2": "LAG",
+    "team1-id": 14176,
+    "team2-id": 11955,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Hairy Scary Bandits",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 0:7)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Hairy Scary Bandits",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Hairy Scary Bandits",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401282,
+    "url": "https://hltv.org/matches/2401282/overtake-sector-vs-olympus-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Overtake Sector",
+    "team2": "Olympus",
+    "team1-id": 13855,
+    "team2-id": 13884,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Olympus",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Olympus",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Olympus",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401280,
+    "url": "https://hltv.org/matches/2401280/big-academy-vs-entropy-dach-masters-season-6-finals",
+    "date": null,
+    "event": "DACH Masters Season 6 Finals",
+    "team1": "BIG Academy",
+    "team2": "Entropy",
+    "team1-id": 10254,
+    "team2-id": 7120,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BIG Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Entropy",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "BIG Academy",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Entropy",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BIG Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Entropy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400866,
+    "url": "https://hltv.org/matches/2400866/infinite-vs-metizport-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "INFINITE",
+    "team2": "Metizport",
+    "team1-id": 10823,
+    "team2-id": 11641,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "INFINITE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "INFINITE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "INFINITE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400728,
+    "url": "https://hltv.org/matches/2400728/legendary100-vs-ryvex-ukic-masters-winter-2026-finals",
+    "date": null,
+    "event": "UKIC Masters Winter 2026 Finals",
+    "team1": "Legendary100",
+    "team2": "Ryvex",
+    "team1-id": 14140,
+    "team2-id": 13974,
+    "team1score": 3,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Legendary100",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ryvex",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Legendary100",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ryvex",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Legendary100",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ryvex",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Legendary100",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ryvex",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Legendary100",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ryvex",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400865,
+    "url": "https://hltv.org/matches/2400865/betclic-vs-ex-rustec-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Betclic",
+    "team2": "ex-RUSTEC",
+    "team1-id": 12916,
+    "team2-id": 13901,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Betclic",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Betclic",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 2:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Betclic",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-RUSTEC",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400864,
+    "url": "https://hltv.org/matches/2400864/envy-vs-unity-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Envy",
+    "team2": "UNiTY",
+    "team1-id": 5991,
+    "team2-id": 12267,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Envy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "UNiTY",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401093,
+    "url": "https://hltv.org/matches/2401093/g2-ares-vs-prestige-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "G2 Ares",
+    "team2": "Prestige",
+    "team1-id": 12889,
+    "team2-id": 13159,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "G2 Ares",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Prestige",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "G2 Ares",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Prestige",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "G2 Ares",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Prestige",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400863,
+    "url": "https://hltv.org/matches/2400863/nuclear-tigeres-vs-acend-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Nuclear TigeRES",
+    "team2": "Acend",
+    "team1-id": 13027,
+    "team2-id": 13518,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Acend",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Acend",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Acend",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (4:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401094,
+    "url": "https://hltv.org/matches/2401094/spirit-academy-green-vs-navi-junior-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Spirit Academy Green",
+    "team2": "NAVI Junior",
+    "team1-id": 14001,
+    "team2-id": 10371,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Spirit Academy Green",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 1:8)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Spirit Academy Green",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Spirit Academy Green",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2400792,
     "url": "https://hltv.org/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
     "date": null,
@@ -1655,7 +2429,57 @@
     "team1-id": 13499,
     "team2-id": 13124,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Voca",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Voca",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400982,

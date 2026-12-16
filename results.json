@@ -1,5 +1,1023 @@
 [
   {
+    "match-id": 2401361,
+    "url": "https://hltv.org/matches/2401361/flyquest-vs-100ra-zowie-extremesland-asia-open-2026",
+    "date": "2026-12-16",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "100RA",
+    "team1-id": 12774,
+    "team2-id": 13718,
+    "team1score": 13,
+    "team2score": 8,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "100RA",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401358,
+    "url": "https://hltv.org/matches/2401358/100ra-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": "2026-12-16",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Diamond Dogs",
+    "team1-id": 13718,
+    "team2-id": 14113,
+    "team1score": 13,
+    "team2score": 5,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401357,
+    "url": "https://hltv.org/matches/2401357/flyquest-vs-oasis-zowie-extremesland-asia-open-2026",
+    "date": "2026-12-16",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "Oasis",
+    "team1-id": 12774,
+    "team2-id": 14033,
+    "team1score": 13,
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Oasis",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401252,
+    "url": "https://hltv.org/matches/2401252/komanda-vs-leo-se-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KOMANDA",
+    "team2": "LEO SE",
+    "team1-id": 14181,
+    "team2-id": 13711,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401318,
+    "url": "https://hltv.org/matches/2401318/pcific-vs-spectre-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "PCIFIC",
+    "team2": "Spectre",
+    "team1-id": 13054,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:1)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "PCIFIC",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (4:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401317,
+    "url": "https://hltv.org/matches/2401317/basement-boys-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "BASEMENT BOYS",
+    "team2": "LFO 10",
+    "team1-id": 13181,
+    "team2-id": 14084,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401316,
+    "url": "https://hltv.org/matches/2401316/inner-circle-academy-vs-fire-flux-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "Fire Flux",
+    "team1-id": 13681,
+    "team2-id": 12960,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 3:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401315,
+    "url": "https://hltv.org/matches/2401315/wbt-academy-vs-xmeta-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "WBT Academy",
+    "team2": "XMETA",
+    "team1-id": 13999,
+    "team2-id": 14103,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401166,
+    "url": "https://hltv.org/matches/2401166/luminosity-vs-infinite-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Luminosity",
+    "team2": "INFINITE",
+    "team1-id": 6021,
+    "team2-id": 10823,
+    "team1score": 13,
+    "team2score": 5,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "INFINITE",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401250,
+    "url": "https://hltv.org/matches/2401250/r-vs-leo-se-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "Þór",
+    "team2": "LEO SE",
+    "team1-id": 11674,
+    "team2-id": 13711,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Þór",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Þór",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Þór",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401165,
+    "url": "https://hltv.org/matches/2401165/bbl-vs-wbt-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "WBT",
+    "team1-id": 13996,
+    "team2-id": 13683,
+    "team1score": 13,
+    "team2score": 8,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BBL",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401311,
+    "url": "https://hltv.org/matches/2401311/saint-sinners-vs-xmeta-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Saint Sinners",
+    "team2": "XMETA",
+    "team1-id": 13998,
+    "team2-id": 14103,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Saint Sinners",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Saint Sinners",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Saint Sinners",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 4:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401314,
+    "url": "https://hltv.org/matches/2401314/young-tigeres-vs-spectre-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Young TigeRES",
+    "team2": "Spectre",
+    "team1-id": 13796,
+    "team2-id": 12562,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Young TigeRES",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Young TigeRES",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Young TigeRES",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401312,
+    "url": "https://hltv.org/matches/2401312/mouz-nxt-vs-fire-flux-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "MOUZ NXT",
+    "team2": "Fire Flux",
+    "team1-id": 11176,
+    "team2-id": 12960,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401164,
+    "url": "https://hltv.org/matches/2401164/monte-vs-infinite-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Monte",
+    "team2": "INFINITE",
+    "team1-id": 11811,
+    "team2-id": 10823,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401163,
+    "url": "https://hltv.org/matches/2401163/aimclub-academy-vs-wbt-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "aimclub Academy",
+    "team2": "WBT",
+    "team1-id": 14180,
+    "team2-id": 13683,
+    "team1score": 5,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401313,
+    "url": "https://hltv.org/matches/2401313/lfo-10-vs-noir-verse-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "LFO 10",
+    "team2": "Noir Verse",
+    "team1-id": 14084,
+    "team2-id": 13877,
+    "team1score": 1,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401100,
+    "url": "https://hltv.org/matches/2401100/nt-vs-drama-european-pro-league-series-11",
+    "date": "2026-12-16",
+    "event": "European Pro League Series 11",
+    "team1": "NT",
+    "team2": "Drama",
+    "team1-id": 14007,
+    "team2-id": 13704,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401330,
+    "url": "https://hltv.org/matches/2401330/nexvoid-vs-avengers-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "NEXVOID",
+    "team2": "Avengers",
+    "team1-id": 13667,
+    "team2-id": 10087,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401162,
+    "url": "https://hltv.org/matches/2401162/luminosity-vs-monte-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Luminosity",
+    "team2": "Monte",
+    "team1-id": 6021,
+    "team2-id": 11811,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401329,
+    "url": "https://hltv.org/matches/2401329/ground-zero-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "Ground Zero",
+    "team2": "ex-Alter Ego",
+    "team1-id": 8536,
+    "team2-id": 14175,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401331,
+    "url": "https://hltv.org/matches/2401331/markandlarry-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "MARKandLARRY",
+    "team2": "TYLOO",
+    "team1-id": 9942,
+    "team2-id": 4863,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401099,
+    "url": "https://hltv.org/matches/2401099/genone-vs-g2-ares-european-pro-league-series-11",
+    "date": "2026-12-16",
+    "event": "European Pro League Series 11",
+    "team1": "GenOne",
+    "team2": "G2 Ares",
+    "team1-id": 11609,
+    "team2-id": 12889,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401161,
+    "url": "https://hltv.org/matches/2401161/bbl-vs-aimclub-academy-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "aimclub Academy",
+    "team1-id": 13996,
+    "team2-id": 14180,
+    "team1score": 13,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401248,
+    "url": "https://hltv.org/matches/2401248/infurity-vs-komanda-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "INFURITY",
+    "team2": "KOMANDA",
+    "team1-id": 8488,
+    "team2-id": 14181,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401310,
+    "url": "https://hltv.org/matches/2401310/magic-vs-wbt-academy-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "magic",
+    "team2": "WBT Academy",
+    "team1-id": 13592,
+    "team2-id": 13999,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401307,
+    "url": "https://hltv.org/matches/2401307/fnatic-vs-pcific-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "PCIFIC",
+    "team1-id": 4623,
+    "team2-id": 13054,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401309,
+    "url": "https://hltv.org/matches/2401309/inner-circle-academy-vs-nemesis-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "Nemesis",
+    "team1-id": 13681,
+    "team2-id": 8634,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401308,
+    "url": "https://hltv.org/matches/2401308/basement-boys-vs-metizport-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "BASEMENT BOYS",
+    "team2": "Metizport",
+    "team1-id": 13181,
+    "team2-id": 11641,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401303,
+    "url": "https://hltv.org/matches/2401303/nemesis-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Nemesis",
+    "team2": "LFO 10",
+    "team1-id": 8634,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401245,
+    "url": "https://hltv.org/matches/2401245/komanda-vs-leo-se-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KOMANDA",
+    "team2": "LEO SE",
+    "team1-id": 14181,
+    "team2-id": 13711,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401244,
+    "url": "https://hltv.org/matches/2401244/infurity-vs-r-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "INFURITY",
+    "team2": "Þór",
+    "team1-id": 8488,
+    "team2-id": 11674,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401302,
+    "url": "https://hltv.org/matches/2401302/fire-flux-vs-metizport-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Fire Flux",
+    "team2": "Metizport",
+    "team1-id": 12960,
+    "team2-id": 11641,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401300,
+    "url": "https://hltv.org/matches/2401300/xmeta-vs-pcific-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "XMETA",
+    "team2": "PCIFIC",
+    "team1-id": 14103,
+    "team2-id": 13054,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401305,
+    "url": "https://hltv.org/matches/2401305/wbt-academy-vs-spectre-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "WBT Academy",
+    "team2": "Spectre",
+    "team1-id": 13999,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401301,
+    "url": "https://hltv.org/matches/2401301/basement-boys-vs-mouz-nxt-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "BASEMENT BOYS",
+    "team2": "MOUZ NXT",
+    "team1-id": 13181,
+    "team2-id": 11176,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401306,
+    "url": "https://hltv.org/matches/2401306/young-tigeres-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Young TigeRES",
+    "team2": "magic",
+    "team1-id": 13796,
+    "team2-id": 13592,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401299,
+    "url": "https://hltv.org/matches/2401299/fnatic-vs-velqor-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "VELQOR",
+    "team1-id": 4623,
+    "team2-id": 14174,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401304,
+    "url": "https://hltv.org/matches/2401304/noir-verse-vs-inner-circle-academy-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Noir Verse",
+    "team2": "Inner Circle Academy",
+    "team1-id": 13877,
+    "team2-id": 13681,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
     "match-id": 2400796,
     "url": "https://hltv.org/matches/2400796/natus-vincere-vs-furia-pgl-major-singapore-2026",
     "date": null,

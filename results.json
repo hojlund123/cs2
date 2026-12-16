@@ -1,5 +1,719 @@
 [
   {
+    "match-id": 2401177,
+    "url": "https://hltv.org/matches/2401177/heroic-vs-illyrians-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "Illyrians",
+    "team1-id": 7175,
+    "team2-id": 11719,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Illyrians",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Illyrians",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "HEROIC",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Illyrians",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401176,
+    "url": "https://hltv.org/matches/2401176/hotu-vs-wbt-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "WBT",
+    "team1-id": 11581,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "HOTU",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(0:12; 2:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "HOTU",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HOTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401249,
+    "url": "https://hltv.org/matches/2401249/dusty-vs-masonic-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "DUSTY",
+    "team2": "MASONIC",
+    "team1-id": 10125,
+    "team2-id": 10867,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "DUSTY",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DUSTY",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "DUSTY",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401222,
+    "url": "https://hltv.org/matches/2401222/rbls-vs-semperfi-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "SemperFi",
+    "team1-id": 12642,
+    "team2-id": 12901,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2401223,
+    "url": "https://hltv.org/matches/2401223/abt-vs-big-academy-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "ABT",
+    "team2": "BIG Academy",
+    "team1-id": 12693,
+    "team2-id": 10254,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401323,
+    "url": "https://hltv.org/matches/2401323/inner-circle-academy-vs-metizport-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "Metizport",
+    "team1-id": 13681,
+    "team2-id": 11641,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401221,
+    "url": "https://hltv.org/matches/2401221/famalico-vs-semperfi-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "SemperFi",
+    "team1-id": 13364,
+    "team2-id": 12901,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401220,
+    "url": "https://hltv.org/matches/2401220/rbls-vs-big-academy-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "BIG Academy",
+    "team1-id": 12642,
+    "team2-id": 10254,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401173,
+    "url": "https://hltv.org/matches/2401173/b8-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "Hype Tech",
+    "team1-id": 11241,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401174,
+    "url": "https://hltv.org/matches/2401174/monte-vs-infinite-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Monte",
+    "team2": "INFINITE",
+    "team1-id": 11811,
+    "team2-id": 10823,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401289,
+    "url": "https://hltv.org/matches/2401289/alliance-vs-kappa-bar-svenska-cupen-2026",
+    "date": "2026-12-16",
+    "event": "Svenska Cupen 2026",
+    "team1": "Alliance",
+    "team2": "Kappa Bar",
+    "team1-id": 12474,
+    "team2-id": 11321,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401247,
+    "url": "https://hltv.org/matches/2401247/masonic-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "MASONIC",
+    "team2": "Västerås",
+    "team1-id": 10867,
+    "team2-id": 13727,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401246,
+    "url": "https://hltv.org/matches/2401246/kuusamo-vs-dusty-ar3na-epicbet-open-season-2",
+    "date": "2026-12-16",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KUUSAMO",
+    "team2": "DUSTY",
+    "team1-id": 13745,
+    "team2-id": 10125,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401172,
+    "url": "https://hltv.org/matches/2401172/eternal-fire-vs-state-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Eternal Fire",
+    "team2": "STATE",
+    "team1-id": 11251,
+    "team2-id": 13623,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401320,
+    "url": "https://hltv.org/matches/2401320/nemesis-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Nemesis",
+    "team2": "magic",
+    "team1-id": 8634,
+    "team2-id": 13592,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401171,
+    "url": "https://hltv.org/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "Balkan Outlaws",
+    "team1-id": 5991,
+    "team2-id": 14130,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401217,
+    "url": "https://hltv.org/matches/2401217/lazer-cats-vs-wbt-academy-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "WBT Academy",
+    "team1-id": 12087,
+    "team2-id": 13999,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401218,
+    "url": "https://hltv.org/matches/2401218/revenix-vs-astral-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "REVENIX",
+    "team2": "ASTRAL",
+    "team1-id": 13960,
+    "team2-id": 13333,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401219,
+    "url": "https://hltv.org/matches/2401219/zotix-vs-next-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "NEXT",
+    "team1-id": 13797,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401322,
+    "url": "https://hltv.org/matches/2401322/lfo-10-vs-pcific-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "LFO 10",
+    "team2": "PCIFIC",
+    "team1-id": 14084,
+    "team2-id": 13054,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401319,
+    "url": "https://hltv.org/matches/2401319/metizport-vs-fnatic-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Metizport",
+    "team2": "fnatic",
+    "team1-id": 11641,
+    "team2-id": 4623,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401215,
+    "url": "https://hltv.org/matches/2401215/lazer-cats-vs-zotix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "ZOTIX",
+    "team1-id": 12087,
+    "team2-id": 13797,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401288,
+    "url": "https://hltv.org/matches/2401288/johnny-speeds-vs-lilmix-svenska-cupen-2026",
+    "date": "2026-12-16",
+    "event": "Svenska Cupen 2026",
+    "team1": "Johnny Speeds",
+    "team2": "Lilmix",
+    "team1-id": 12604,
+    "team2-id": 9735,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401214,
+    "url": "https://hltv.org/matches/2401214/revenix-vs-wbt-academy-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "REVENIX",
+    "team2": "WBT Academy",
+    "team1-id": 13960,
+    "team2-id": 13999,
+    "team1score": 9,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401216,
+    "url": "https://hltv.org/matches/2401216/astral-vs-next-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "ASTRAL",
+    "team2": "NEXT",
+    "team1-id": 13333,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401212,
+    "url": "https://hltv.org/matches/2401212/zotix-vs-revenix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "REVENIX",
+    "team1-id": 13797,
+    "team2-id": 13960,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401211,
+    "url": "https://hltv.org/matches/2401211/wbt-academy-vs-astral-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "ASTRAL",
+    "team1-id": 13999,
+    "team2-id": 13333,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401287,
+    "url": "https://hltv.org/matches/2401287/eyeballers-vs-brandbergen-shooters-svenska-cupen-2026",
+    "date": "2026-12-16",
+    "event": "Svenska Cupen 2026",
+    "team1": "EYEBALLERS",
+    "team2": "Brandbergen Shooters",
+    "team1-id": 11737,
+    "team2-id": 11039,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401167,
+    "url": "https://hltv.org/matches/2401167/inner-circle-vs-illyrians-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Inner Circle",
+    "team2": "Illyrians",
+    "team1-id": 13117,
+    "team2-id": 11719,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401168,
+    "url": "https://hltv.org/matches/2401168/heroic-vs-pure-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "PURE",
+    "team1-id": 7175,
+    "team2-id": 13777,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401213,
+    "url": "https://hltv.org/matches/2401213/lazer-cats-vs-next-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "NEXT",
+    "team1-id": 12087,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401321,
+    "url": "https://hltv.org/matches/2401321/wbt-academy-vs-inner-circle-academy-esl-challenger-league-season-52-europe-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "WBT Academy",
+    "team2": "Inner Circle Academy",
+    "team1-id": 13999,
+    "team2-id": 13681,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401169,
+    "url": "https://hltv.org/matches/2401169/hotu-vs-9ine-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "9INE",
+    "team1-id": 11581,
+    "team2-id": 10278,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401170,
+    "url": "https://hltv.org/matches/2401170/wbt-vs-aimclub-academy-digital-crusade-draculan-season-8",
+    "date": "2026-12-16",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "WBT",
+    "team2": "aimclub Academy",
+    "team1-id": 13683,
+    "team2-id": 14180,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401209,
+    "url": "https://hltv.org/matches/2401209/lazer-cats-vs-astral-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "ASTRAL",
+    "team1-id": 12087,
+    "team2-id": 13333,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2401332,
+    "url": "https://hltv.org/matches/2401332/lynn-vision-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": "2026-12-16",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "Lynn Vision",
+    "team2": "ex-Alter Ego",
+    "team1-id": 8840,
+    "team2-id": 14175,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401208,
+    "url": "https://hltv.org/matches/2401208/wbt-academy-vs-zotix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "ZOTIX",
+    "team1-id": 13999,
+    "team2-id": 13797,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2401365,
+    "url": "https://hltv.org/matches/2401365/100ra-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": "2026-12-16",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Diamond Dogs",
+    "team1-id": 13718,
+    "team2-id": 14113,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401210,
+    "url": "https://hltv.org/matches/2401210/next-vs-revenix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "NEXT",
+    "team2": "REVENIX",
+    "team1-id": 14182,
+    "team2-id": 13960,
+    "team1score": 3,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401101,
+    "url": "https://hltv.org/matches/2401101/forze-reload-vs-tulpar-european-pro-league-series-11",
+    "date": "2026-12-16",
+    "event": "European Pro League Series 11",
+    "team1": "FORZE Reload",
+    "team2": "TulpaR",
+    "team1-id": 12857,
+    "team2-id": 8610,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401286,
+    "url": "https://hltv.org/matches/2401286/lfo-10-vs-kappa-bar-svenska-cupen-2026",
+    "date": "2026-12-16",
+    "event": "Svenska Cupen 2026",
+    "team1": "LFO 10",
+    "team2": "Kappa Bar",
+    "team1-id": 14084,
+    "team2-id": 11321,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401206,
+    "url": "https://hltv.org/matches/2401206/astral-vs-zotix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "ASTRAL",
+    "team2": "ZOTIX",
+    "team1-id": 13333,
+    "team2-id": 13797,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401205,
+    "url": "https://hltv.org/matches/2401205/lazer-cats-vs-revenix-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "REVENIX",
+    "team1-id": 12087,
+    "team2-id": 13960,
+    "team1score": 13,
+    "team2score": 9
+  },
+  {
+    "match-id": 2401363,
+    "url": "https://hltv.org/matches/2401363/oasis-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": "2026-12-16",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Oasis",
+    "team2": "Diamond Dogs",
+    "team1-id": 14033,
+    "team2-id": 14113,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401207,
+    "url": "https://hltv.org/matches/2401207/next-vs-wbt-academy-roman-imperium-cup-x",
+    "date": "2026-12-16",
+    "event": "Roman Imperium Cup X",
+    "team1": "NEXT",
+    "team2": "WBT Academy",
+    "team1-id": 14182,
+    "team2-id": 13999,
+    "team1score": 1,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401285,
+    "url": "https://hltv.org/matches/2401285/alliance-vs-coinstep-svenska-cupen-2026",
+    "date": "2026-12-16",
+    "event": "Svenska Cupen 2026",
+    "team1": "Alliance",
+    "team2": "Coinstep",
+    "team1-id": 12474,
+    "team2-id": 14136,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401102,
+    "url": "https://hltv.org/matches/2401102/ex-inox-vs-fire-flux-european-pro-league-series-11",
+    "date": "2026-12-16",
+    "event": "European Pro League Series 11",
+    "team1": "ex-INOX",
+    "team2": "Fire Flux",
+    "team1-id": 14116,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
     "match-id": 2401361,
     "url": "https://hltv.org/matches/2401361/flyquest-vs-100ra-zowie-extremesland-asia-open-2026",
     "date": "2026-12-16",

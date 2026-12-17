@@ -1,5 +1,325 @@
 [
   {
+    "match-id": 2401231,
+    "url": "https://hltv.org/matches/2401231/saw-vs-abt-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "SAW",
+    "team2": "ABT",
+    "team1-id": 10567,
+    "team2-id": 12693,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "SAW",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401333,
+    "url": "https://hltv.org/matches/2401333/nexvoid-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "NEXVOID",
+    "team2": "TYLOO",
+    "team1-id": 13667,
+    "team2-id": 4863,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401103,
+    "url": "https://hltv.org/matches/2401103/phantom-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Phantom",
+    "team2": "DONSTU",
+    "team1-id": 13173,
+    "team2-id": 13714,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Phantom",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Phantom",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Phantom",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401291,
+    "url": "https://hltv.org/matches/2401291/coinstep-vs-lfo-10-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Coinstep",
+    "team2": "LFO 10",
+    "team1-id": 14136,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Coinstep",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Coinstep",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 0:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Coinstep",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401350,
+    "url": "https://hltv.org/matches/2401350/brazil-fe-vs-portugal-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Brazil fe",
+    "team2": "Portugal fe",
+    "team1-id": 12441,
+    "team2-id": 2934,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401349,
+    "url": "https://hltv.org/matches/2401349/usa-fe-vs-kyrgyzstan-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "USA fe",
+    "team2": "Kyrgyzstan fe",
+    "team1-id": 12440,
+    "team2-id": 14187,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401364,
+    "url": "https://hltv.org/matches/2401364/maestro-vs-nora-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Maestro",
+    "team2": "Nora",
+    "team1-id": 14112,
+    "team2-id": 14156,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401230,
+    "url": "https://hltv.org/matches/2401230/m80-vs-zotix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "M80",
+    "team2": "ZOTIX",
+    "team1-id": 12376,
+    "team2-id": 13797,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401362,
+    "url": "https://hltv.org/matches/2401362/6yubojlbl-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "6yuBoJlbl",
+    "team2": "Stallions",
+    "team1-id": 14079,
+    "team2-id": 14081,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401360,
+    "url": "https://hltv.org/matches/2401360/nora-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Nora",
+    "team2": "Stallions",
+    "team1-id": 14156,
+    "team2-id": 14081,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
     "match-id": 2401387,
     "url": "https://hltv.org/matches/2401387/marsborne-vs-iowa-stormboar-nstlga-black-pearl-cup-2026",
     "date": null,

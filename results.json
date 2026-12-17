@@ -1,5 +1,949 @@
 [
   {
+    "match-id": 2401189,
+    "url": "https://hltv.org/matches/2401189/heroic-vs-bbl-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "BBL",
+    "team1-id": 7175,
+    "team2-id": 13996,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HEROIC",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401190,
+    "url": "https://hltv.org/matches/2401190/state-vs-luminosity-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "Luminosity",
+    "team1-id": 13623,
+    "team2-id": 6021,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "STATE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "STATE",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "STATE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401294,
+    "url": "https://hltv.org/matches/2401294/eyeballers-vs-lilmix-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "EYEBALLERS",
+    "team2": "Lilmix",
+    "team1-id": 11737,
+    "team2-id": 9735,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "EYEBALLERS",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "EYEBALLERS",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "EYEBALLERS",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401187,
+    "url": "https://hltv.org/matches/2401187/wbt-vs-inner-circle-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "WBT",
+    "team2": "Inner Circle",
+    "team1-id": 13683,
+    "team2-id": 13117,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "WBT",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 1:3)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "WBT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401251,
+    "url": "https://hltv.org/matches/2401251/kuusamo-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KUUSAMO",
+    "team2": "Västerås",
+    "team1-id": 13745,
+    "team2-id": 13727,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "KUUSAMO",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "KUUSAMO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "KUUSAMO",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401327,
+    "url": "https://hltv.org/matches/2401327/fnatic-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "LFO 10",
+    "team1-id": 4623,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "fnatic",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401234,
+    "url": "https://hltv.org/matches/2401234/zotix-vs-wbt-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "WBT Academy",
+    "team1-id": 13797,
+    "team2-id": 13999,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(0:12; 0:1)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "ZOTIX",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401236,
+    "url": "https://hltv.org/matches/2401236/m80-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "M80",
+    "team2": "BIG Academy",
+    "team1-id": 12376,
+    "team2-id": 10254,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "M80",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401235,
+    "url": "https://hltv.org/matches/2401235/lazer-cats-vs-saw-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "SAW",
+    "team1-id": 12087,
+    "team2-id": 10567,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lazer Cats",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Lazer Cats",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Lazer Cats",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "SAW",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401184,
+    "url": "https://hltv.org/matches/2401184/eternal-fire-vs-monte-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Eternal Fire",
+    "team2": "Monte",
+    "team1-id": 11251,
+    "team2-id": 11811,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Eternal Fire",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 0:8)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Eternal Fire",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Eternal Fire",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401183,
+    "url": "https://hltv.org/matches/2401183/hotu-vs-pure-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "PURE",
+    "team1-id": 11581,
+    "team2-id": 13777,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HOTU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PURE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "HOTU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PURE",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "HOTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PURE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401326,
+    "url": "https://hltv.org/matches/2401326/inner-circle-academy-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "LFO 10",
+    "team1-id": 13681,
+    "team2-id": 14084,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "22",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "20",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (10:8)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401186,
+    "url": "https://hltv.org/matches/2401186/balkan-outlaws-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Balkan Outlaws",
+    "team2": "Hype Tech",
+    "team1-id": 14130,
+    "team2-id": 14147,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Balkan Outlaws",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Balkan Outlaws",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 1:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Balkan Outlaws",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401325,
+    "url": "https://hltv.org/matches/2401325/fnatic-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "magic",
+    "team1-id": 4623,
+    "team2-id": 13592,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401185,
+    "url": "https://hltv.org/matches/2401185/illyrians-vs-9ine-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Illyrians",
+    "team2": "9INE",
+    "team1-id": 11719,
+    "team2-id": 10278,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401232,
+    "url": "https://hltv.org/matches/2401232/wbt-academy-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "BIG Academy",
+    "team1-id": 13999,
+    "team2-id": 10254,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401293,
+    "url": "https://hltv.org/matches/2401293/kappa-bar-vs-coinstep-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Kappa Bar",
+    "team2": "Coinstep",
+    "team1-id": 11321,
+    "team2-id": 14136,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401233,
+    "url": "https://hltv.org/matches/2401233/famalico-vs-lazer-cats-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "Lazer Cats",
+    "team1-id": 13364,
+    "team2-id": 12087,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401180,
+    "url": "https://hltv.org/matches/2401180/b8-vs-monte-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "Monte",
+    "team1-id": 11241,
+    "team2-id": 11811,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401179,
+    "url": "https://hltv.org/matches/2401179/envy-vs-eternal-fire-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "Eternal Fire",
+    "team1-id": 5991,
+    "team2-id": 11251,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401104,
+    "url": "https://hltv.org/matches/2401104/butterfly-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Butterfly",
+    "team2": "Glitch",
+    "team1-id": 13908,
+    "team2-id": 14077,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401182,
+    "url": "https://hltv.org/matches/2401182/luminosity-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Luminosity",
+    "team2": "Hype Tech",
+    "team1-id": 6021,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401292,
+    "url": "https://hltv.org/matches/2401292/brandbergen-shooters-vs-lilmix-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Brandbergen Shooters",
+    "team2": "Lilmix",
+    "team1-id": 11039,
+    "team2-id": 9735,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401181,
+    "url": "https://hltv.org/matches/2401181/state-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "Balkan Outlaws",
+    "team1-id": 13623,
+    "team2-id": 14130,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401366,
+    "url": "https://hltv.org/matches/2401366/stallions-vs-nora-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Stallions",
+    "team2": "Nora",
+    "team1-id": 14081,
+    "team2-id": 14156,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401351,
+    "url": "https://hltv.org/matches/2401351/france-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "France fe",
+    "team2": "Netherlands fe",
+    "team1-id": 9752,
+    "team2-id": 2937,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401352,
+    "url": "https://hltv.org/matches/2401352/poland-fe-vs-indonesia-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Poland fe",
+    "team2": "Indonesia fe",
+    "team1-id": 2933,
+    "team2-id": 14186,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
     "match-id": 2401231,
     "url": "https://hltv.org/matches/2401231/saw-vs-abt-roman-imperium-cup-x",
     "date": null,

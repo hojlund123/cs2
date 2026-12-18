@@ -1,5 +1,347 @@
 [
   {
+    "match-id": 2401336,
+    "url": "https://hltv.org/matches/2401336/marsborne-vs-lag-esl-challenger-league-season-52-north-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Finals",
+    "team1": "Marsborne",
+    "team2": "LAG",
+    "team1-id": 13124,
+    "team2-id": 11955,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Marsborne",
+          "score": "19",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "22",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 4:8) (7:10)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Marsborne",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401367,
+    "url": "https://hltv.org/matches/2401367/flyquest-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "Stallions",
+    "team1-id": 12774,
+    "team2-id": 14081,
+    "team1score": 13,
+    "team2score": 4,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Stallions",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401389,
+    "url": "https://hltv.org/matches/2401389/detonate-vs-iowa-stormboar-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "DETONATE",
+    "team2": "Iowa Stormboar",
+    "team1-id": 11336,
+    "team2-id": 13857,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "DETONATE",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Iowa Stormboar",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "DETONATE",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Iowa Stormboar",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DETONATE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Iowa Stormboar",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401339,
+    "url": "https://hltv.org/matches/2401339/barca-vs-imperial-esl-challenger-league-season-52-south-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Finals",
+    "team1": "BARCA",
+    "team2": "Imperial",
+    "team1-id": 14107,
+    "team2-id": 11655,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Imperial",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Imperial",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BARCA",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Imperial",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401253,
+    "url": "https://hltv.org/matches/2401253/dusty-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "DUSTY",
+    "team2": "Västerås",
+    "team1-id": 10125,
+    "team2-id": 13727,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "DUSTY",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "DUSTY",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "15",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "DUSTY",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Västerås",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401188,
+    "url": "https://hltv.org/matches/2401188/envy-vs-b8-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "B8",
+    "team1-id": 5991,
+    "team2-id": 11241,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "B8",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Envy",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Envy",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2401189,
     "url": "https://hltv.org/matches/2401189/heroic-vs-bbl-digital-crusade-draculan-season-8",
     "date": null,
@@ -785,7 +1127,57 @@
     "team1-id": 4623,
     "team2-id": 13592,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "magic",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "fnatic",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "magic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "fnatic",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "magic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401185,
@@ -797,7 +1189,57 @@
     "team1-id": 11719,
     "team2-id": 10278,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Illyrians",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "9INE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Illyrians",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "9INE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Illyrians",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "9INE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401232,
@@ -809,7 +1251,57 @@
     "team1-id": 13999,
     "team2-id": 10254,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401293,
@@ -821,7 +1313,57 @@
     "team1-id": 11321,
     "team2-id": 14136,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401233,
@@ -833,7 +1375,57 @@
     "team1-id": 13364,
     "team2-id": 12087,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Famalicão",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lazer Cats",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 2:7)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Famalicão",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lazer Cats",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Famalicão",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lazer Cats",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401180,
@@ -845,7 +1437,57 @@
     "team1-id": 11241,
     "team2-id": 11811,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "B8",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(10:2; 1:11)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401179,
@@ -857,7 +1499,57 @@
     "team1-id": 5991,
     "team2-id": 11251,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Envy",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 1:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401104,
@@ -869,7 +1561,57 @@
     "team1-id": 13908,
     "team2-id": 14077,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Butterfly",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Butterfly",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Butterfly",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401182,
@@ -881,7 +1623,57 @@
     "team1-id": 6021,
     "team2-id": 14147,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Luminosity",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401292,

@@ -1,5 +1,533 @@
 [
   {
+    "match-id": 2401405,
+    "url": "https://hltv.org/matches/2401405/team-get-right-vs-team-friberg-showmatch-cs",
+    "date": null,
+    "event": "Showmatch CS",
+    "team1": "Team GeT_RiGhT",
+    "team2": "Team friberg",
+    "team1-id": 11407,
+    "team2-id": null,
+    "team1score": 14,
+    "team2score": 16,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Team GeT_RiGhT",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Team friberg",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (2:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401256,
+    "url": "https://hltv.org/matches/2401256/havu-vs-masonic-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "HAVU",
+    "team2": "MASONIC",
+    "team1-id": 7865,
+    "team2-id": 10867,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "HAVU",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MASONIC",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401199,
+    "url": "https://hltv.org/matches/2401199/b8-vs-hotu-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "HOTU",
+    "team1-id": 11241,
+    "team2-id": 11581,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 9:3) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401356,
+    "url": "https://hltv.org/matches/2401356/brazil-fe-vs-poland-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Brazil fe",
+    "team2": "Poland fe",
+    "team1-id": 12441,
+    "team2-id": 2933,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Poland fe",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Poland fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 3:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Poland fe",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401242,
+    "url": "https://hltv.org/matches/2401242/wbt-academy-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "BIG Academy",
+    "team1-id": 13999,
+    "team2-id": 10254,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 2:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401376,
+    "url": "https://hltv.org/matches/2401376/100ra-vs-lynn-vision-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Lynn Vision",
+    "team1-id": 13718,
+    "team2-id": 8840,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "100RA",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401297,
+    "url": "https://hltv.org/matches/2401297/kappa-bar-vs-eyeballers-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Kappa Bar",
+    "team2": "EYEBALLERS",
+    "team1-id": 11321,
+    "team2-id": 11737,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "EYEBALLERS",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "EYEBALLERS",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 2:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Kappa Bar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "EYEBALLERS",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401108,
+    "url": "https://hltv.org/matches/2401108/forze-reload-vs-fire-flux-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "FORZE Reload",
+    "team2": "Fire Flux",
+    "team1-id": 12857,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401200,
+    "url": "https://hltv.org/matches/2401200/state-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "WBT",
+    "team1-id": 13623,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "STATE",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "STATE",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 0:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "STATE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401107,
     "url": "https://hltv.org/matches/2401107/genone-vs-nt-european-pro-league-series-11",
     "date": null,
@@ -2861,7 +3389,57 @@
     "team1-id": 14081,
     "team2-id": 12646,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Stallions",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Stallions",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Stallions",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401342,

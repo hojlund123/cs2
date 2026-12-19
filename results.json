@@ -1,5 +1,625 @@
 [
   {
+    "match-id": 2401369,
+    "url": "https://hltv.org/matches/2401369/lynn-vision-vs-100ra-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Lynn Vision",
+    "team2": "100RA",
+    "team1-id": 8840,
+    "team2-id": 13718,
+    "team1score": 8,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401345,
+    "url": "https://hltv.org/matches/2401345/mongolia-vs-kazakhstan-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Mongolia",
+    "team2": "Kazakhstan",
+    "team1-id": 7050,
+    "team2-id": 5115,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Mongolia",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kazakhstan",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Mongolia",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kazakhstan",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Mongolia",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kazakhstan",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401398,
+    "url": "https://hltv.org/matches/2401398/1jin-vs-feet67-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "1JIN",
+    "team2": "feet67",
+    "team1-id": 14189,
+    "team2-id": 14133,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "1JIN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "1JIN",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "1JIN",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 8:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401397,
+    "url": "https://hltv.org/matches/2401397/marsborne-vs-swole-patrol-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "Marsborne",
+    "team2": "Swole Patrol",
+    "team1-id": 13124,
+    "team2-id": 7726,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Swole Patrol",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Swole Patrol",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Swole Patrol",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401340,
+    "url": "https://hltv.org/matches/2401340/dendele-vs-barca-esl-challenger-league-season-52-south-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Finals",
+    "team1": "DENDELE",
+    "team2": "BARCA",
+    "team1-id": 13926,
+    "team2-id": 14107,
+    "team1score": 3,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "DENDELE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "DENDELE",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DENDELE",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "16",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "DENDELE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "DENDELE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401388,
+    "url": "https://hltv.org/matches/2401388/without-a-roof-vs-marsborne-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "Without a Roof",
+    "team2": "Marsborne",
+    "team1-id": 6914,
+    "team2-id": 13124,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401400,
+    "url": "https://hltv.org/matches/2401400/lag-vs-kairo-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "LAG",
+    "team2": "Kairo",
+    "team1-id": 11955,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "LAG",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401399,
+    "url": "https://hltv.org/matches/2401399/exodia-vs-farmville-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "EXODIA",
+    "team2": "FarmVille",
+    "team1-id": 14050,
+    "team2-id": 13665,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "EXODIA",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FarmVille",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401197,
+    "url": "https://hltv.org/matches/2401197/bbl-vs-hotu-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "HOTU",
+    "team1-id": 13996,
+    "team2-id": 11581,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "BBL",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "16",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BBL",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BBL",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "HOTU",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (1:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401328,
+    "url": "https://hltv.org/matches/2401328/magic-vs-fnatic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "magic",
+    "team2": "fnatic",
+    "team1-id": 13592,
+    "team2-id": 4623,
+    "team1score": 1,
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "magic",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 0:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "magic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "fnatic",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "magic",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "magic",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "magic",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "fnatic",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401296,
     "url": "https://hltv.org/matches/2401296/alliance-vs-eyeballers-svenska-cupen-2026",
     "date": null,
@@ -1155,7 +1775,57 @@
     "team1-id": 12440,
     "team2-id": 12441,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "USA fe",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "USA fe",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "USA fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Brazil fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401191,
@@ -1167,7 +1837,57 @@
     "team1-id": 11581,
     "team2-id": 6021,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "HOTU",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "HOTU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "HOTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Luminosity",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401106,
@@ -1179,7 +1899,57 @@
     "team1-id": 11312,
     "team2-id": 12562,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "QUAZAR",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:1)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "QUAZAR",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "QUAZAR",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401193,
@@ -1191,7 +1961,57 @@
     "team1-id": 10278,
     "team2-id": 5991,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "9INE",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 3:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "9INE",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Envy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "9INE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Envy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401192,
@@ -1203,7 +2023,57 @@
     "team1-id": 11811,
     "team2-id": 13996,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Monte",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Monte",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Monte",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BBL",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401237,

@@ -1,5 +1,409 @@
 [
   {
+    "match-id": 2401107,
+    "url": "https://hltv.org/matches/2401107/genone-vs-nt-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "GenOne",
+    "team2": "NT",
+    "team1-id": 11609,
+    "team2-id": 14007,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "GenOne",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "GenOne",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 4:8) (5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "GenOne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401355,
+    "url": "https://hltv.org/matches/2401355/usa-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "USA fe",
+    "team2": "Netherlands fe",
+    "team1-id": 12440,
+    "team2-id": 2937,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "USA fe",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "USA fe",
+          "score": "15",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 4:8) (3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "USA fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401374,
+    "url": "https://hltv.org/matches/2401374/lynn-vision-vs-6yubojlbl-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Lynn Vision",
+    "team2": "6yuBoJlbl",
+    "team1-id": 8840,
+    "team2-id": 14079,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "6yuBoJlbl",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "6yuBoJlbl",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "6yuBoJlbl",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401346,
+    "url": "https://hltv.org/matches/2401346/romania-vs-lithuania-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Romania",
+    "team2": "Lithuania",
+    "team1-id": 5105,
+    "team2-id": 5112,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Romania",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 0:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Romania",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Romania",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401372,
+    "url": "https://hltv.org/matches/2401372/100ra-vs-bcgame-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "BC.Game",
+    "team1-id": 13718,
+    "team2-id": 12878,
+    "team1score": 2,
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "100RA",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 1:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401370,
+    "url": "https://hltv.org/matches/2401370/bcgame-vs-6yubojlbl-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "BC.Game",
+    "team2": "6yuBoJlbl",
+    "team1-id": 12878,
+    "team2-id": 14079,
+    "team1score": 13,
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "6yuBoJlbl",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401337,
+    "url": "https://hltv.org/matches/2401337/voca-vs-lag-esl-challenger-league-season-52-north-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Finals",
+    "team1": "Voca",
+    "team2": "LAG",
+    "team1-id": 13499,
+    "team2-id": 11955,
+    "team1score": 3,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Voca",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Voca",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Voca",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Voca",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401369,
     "url": "https://hltv.org/matches/2401369/lynn-vision-vs-100ra-zowie-extremesland-asia-open-2026",
     "date": null,
@@ -2085,7 +2489,57 @@
     "team1-id": 13364,
     "team2-id": 12693,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Famalicão",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Famalicão",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Famalicão",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ABT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401375,
@@ -2097,7 +2551,57 @@
     "team1-id": 12774,
     "team2-id": 12646,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(12:0; 1:1)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Chinggis Warriors",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401343,
@@ -2109,7 +2613,57 @@
     "team1-id": 5112,
     "team2-id": 7044,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Iran",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Iran",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lithuania",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Iran",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401344,
@@ -2121,7 +2675,57 @@
     "team1-id": 5105,
     "team2-id": 6311,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Romania",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Indonesia",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Romania",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Indonesia",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Romania",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Indonesia",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401105,
@@ -2133,7 +2737,57 @@
     "team1-id": 13518,
     "team2-id": 10371,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Acend",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Acend",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Acend",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401341,
@@ -2145,7 +2799,57 @@
     "team1-id": 5115,
     "team2-id": 6208,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Argentina",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Argentina",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Argentina",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401373,

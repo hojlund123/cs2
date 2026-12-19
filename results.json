@@ -1,5 +1,501 @@
 [
   {
+    "match-id": 2401202,
+    "url": "https://hltv.org/matches/2401202/b8-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "WBT",
+    "team1-id": 11241,
+    "team2-id": 13683,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "B8",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "B8",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401404,
+    "url": "https://hltv.org/matches/2401404/korvax-vs-gringos-winamax-spanish-circuit-season-4",
+    "date": null,
+    "event": "Winamax Spanish Circuit Season 4",
+    "team1": "Korvax",
+    "team2": "GRINGOS",
+    "team1-id": 14191,
+    "team2-id": 13630,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Korvax",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "GRINGOS",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Korvax",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "GRINGOS",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Korvax",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "GRINGOS",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401395,
+    "url": "https://hltv.org/matches/2401395/ttg-vs-trafficpills-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "TTG",
+    "team2": "TrafficPills",
+    "team1-id": 14119,
+    "team2-id": 13981,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "TTG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TrafficPills",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "TTG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TrafficPills",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "TTG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TrafficPills",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401394,
+    "url": "https://hltv.org/matches/2401394/falcons-force-vs-vpprodigy-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "Falcons Force",
+    "team2": "VP.Prodigy",
+    "team1-id": 13321,
+    "team2-id": 10864,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "VP.Prodigy",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "VP.Prodigy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "VP.Prodigy",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (4:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401257,
+    "url": "https://hltv.org/matches/2401257/spectre-vs-infurity-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "Spectre",
+    "team2": "INFURITY",
+    "team1-id": 12562,
+    "team2-id": 8488,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Spectre",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Spectre",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Spectre",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401381,
+    "url": "https://hltv.org/matches/2401381/9z-vs-falconeta-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "9z",
+    "team2": "FALCONETA",
+    "team1-id": 9996,
+    "team2-id": 14185,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "9z",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FALCONETA",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "9z",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FALCONETA",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "9z",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FALCONETA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401243,
+    "url": "https://hltv.org/matches/2401243/saw-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "SAW",
+    "team2": "BIG Academy",
+    "team1-id": 10567,
+    "team2-id": 10254,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "SAW",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "SAW",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BIG Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401201,
+    "url": "https://hltv.org/matches/2401201/heroic-vs-inner-circle-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "Inner Circle",
+    "team1-id": 7175,
+    "team2-id": 13117,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HEROIC",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "HEROIC",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Inner Circle",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401405,
     "url": "https://hltv.org/matches/2401405/team-get-right-vs-team-friberg-showmatch-cs",
     "date": null,
@@ -3451,7 +3947,57 @@
     "team1-id": 7050,
     "team2-id": 8601,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Mongolia",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Iraq",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Mongolia",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Iraq",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Mongolia",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Iraq",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401371,
@@ -3463,7 +4009,27 @@
     "team1-id": 12774,
     "team2-id": 4863,
     "team1score": 5,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401368,
@@ -3475,7 +4041,27 @@
     "team1-id": 12646,
     "team2-id": 4863,
     "team1score": 6,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Chinggis Warriors",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 0:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401336,
@@ -5163,7 +5749,57 @@
     "team1-id": 11039,
     "team2-id": 9735,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Brandbergen Shooters",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Brandbergen Shooters",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 0:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Brandbergen Shooters",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lilmix",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401181,
@@ -5175,7 +5811,57 @@
     "team1-id": 13623,
     "team2-id": 14130,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "STATE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Balkan Outlaws",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "STATE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Balkan Outlaws",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "STATE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Balkan Outlaws",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401366,

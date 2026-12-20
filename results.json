@@ -1,5 +1,469 @@
 [
   {
+    "match-id": 2401347,
+    "url": "https://hltv.org/matches/2401347/mongolia-vs-romania-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Mongolia",
+    "team2": "Romania",
+    "team1-id": 7050,
+    "team2-id": 5105,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Mongolia",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Romania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 0:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Mongolia",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Romania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Mongolia",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Romania",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401402,
+    "url": "https://hltv.org/matches/2401402/farmville-vs-kairo-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "FarmVille",
+    "team2": "Kairo",
+    "team1-id": 13665,
+    "team2-id": 14190,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FarmVille",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FarmVille",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "FarmVille",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kairo",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401401,
+    "url": "https://hltv.org/matches/2401401/marsborne-vs-feet67-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "Marsborne",
+    "team2": "feet67",
+    "team1-id": 13124,
+    "team2-id": 14133,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "feet67",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401382,
+    "url": "https://hltv.org/matches/2401382/9z-vs-shinden-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "9z",
+    "team2": "ShindeN",
+    "team1-id": 9996,
+    "team2-id": 12959,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "9z",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "9z",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "9z",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ShindeN",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401258,
+    "url": "https://hltv.org/matches/2401258/havu-vs-infurity-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "HAVU",
+    "team2": "INFURITY",
+    "team1-id": 7865,
+    "team2-id": 8488,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "HAVU",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "INFURITY",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401298,
+    "url": "https://hltv.org/matches/2401298/johnny-speeds-vs-alliance-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Johnny Speeds",
+    "team2": "Alliance",
+    "team1-id": 12604,
+    "team2-id": 12474,
+    "team1score": 1,
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401380,
+    "url": "https://hltv.org/matches/2401380/shinden-vs-papagaio-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "ShindeN",
+    "team2": "PAPAGAIO",
+    "team1-id": 12959,
+    "team2-id": 14184,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "ShindeN",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "ShindeN",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401202,
     "url": "https://hltv.org/matches/2401202/b8-vs-wbt-digital-crusade-draculan-season-8",
     "date": null,
@@ -5873,7 +6337,57 @@
     "team1-id": 14081,
     "team2-id": 14156,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Stallions",
+          "score": "20",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nora",
+          "score": "22",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 9:3) (8:10)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Stallions",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nora",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Stallions",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nora",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401351,
@@ -5885,7 +6399,57 @@
     "team1-id": 9752,
     "team2-id": 2937,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "France fe",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "France fe",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "France fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Netherlands fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401352,
@@ -5897,7 +6461,57 @@
     "team1-id": 2933,
     "team2-id": 14186,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Poland fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Indonesia fe",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Poland fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Indonesia fe",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Poland fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Indonesia fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401231,
@@ -6157,7 +6771,57 @@
     "team1-id": 12441,
     "team2-id": 2934,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Portugal fe",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Portugal fe",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Brazil fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Portugal fe",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401349,
@@ -6169,7 +6833,57 @@
     "team1-id": 12440,
     "team2-id": 14187,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "USA fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kyrgyzstan fe",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "USA fe",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kyrgyzstan fe",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "USA fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kyrgyzstan fe",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401364,

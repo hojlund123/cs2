@@ -1,5 +1,315 @@
 [
   {
+    "match-id": 2401403,
+    "url": "https://hltv.org/matches/2401403/marsborne-vs-farmville-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "Marsborne",
+    "team2": "FarmVille",
+    "team1-id": 13124,
+    "team2-id": 13665,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FarmVille",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FarmVille",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FarmVille",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401385,
+    "url": "https://hltv.org/matches/2401385/shinden-vs-9z-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "ShindeN",
+    "team2": "9z",
+    "team1-id": 12959,
+    "team2-id": 9996,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "ShindeN",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "9z",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "9z",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "ShindeN",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "9z",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401427,
+    "url": "https://hltv.org/matches/2401427/fortress-vs-encelade-cct-2026-contenders-europe-series-12",
+    "date": null,
+    "event": "CCT 2026 Contenders Europe Series 12",
+    "team1": "Fortress",
+    "team2": "ENCELADE",
+    "team1-id": 13646,
+    "team2-id": 14160,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Fortress",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Fortress",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Fortress",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401384,
+    "url": "https://hltv.org/matches/2401384/9z-vs-papagaio-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "9z",
+    "team2": "PAPAGAIO",
+    "team1-id": 9996,
+    "team2-id": 14184,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "9z",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "9z",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "9z",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PAPAGAIO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401396,
+    "url": "https://hltv.org/matches/2401396/falcons-force-vs-ttg-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "Falcons Force",
+    "team2": "TTG",
+    "team1-id": 13321,
+    "team2-id": 14119,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "16",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TTG",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(9:3; 3:9) (4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TTG",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TTG",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2401426,
     "url": "https://hltv.org/matches/2401426/dnk-vs-haze-cct-2026-contenders-europe-series-12",
     "date": null,
@@ -10081,7 +10391,27 @@
     "team1-id": 12087,
     "team2-id": 13333,
     "team1score": 16,
-    "team2score": 14
+    "team2score": 14,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lazer Cats",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ASTRAL",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 2:10) (4:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401332,
@@ -10093,7 +10423,57 @@
     "team1-id": 8840,
     "team2-id": 14175,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(11:1; 1:11) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401208,
@@ -10105,7 +10485,27 @@
     "team1-id": 13999,
     "team2-id": 13797,
     "team1score": 13,
-    "team2score": 3
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ZOTIX",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401365,
@@ -10117,7 +10517,57 @@
     "team1-id": 13718,
     "team2-id": 14113,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:1)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "100RA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "(12:0; 1:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "100RA",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401210,
@@ -10129,7 +10579,27 @@
     "team1-id": 14182,
     "team2-id": 13960,
     "team1score": 3,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "NEXT",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "REVENIX",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401101,
@@ -10141,7 +10611,57 @@
     "team1-id": 12857,
     "team2-id": 8610,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FORZE Reload",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401286,
@@ -10153,7 +10673,57 @@
     "team1-id": 14084,
     "team2-id": 11321,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "LFO 10",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kappa Bar",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "LFO 10",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kappa Bar",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "LFO 10",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kappa Bar",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401206,
@@ -10165,7 +10735,27 @@
     "team1-id": 13333,
     "team2-id": 13797,
     "team1score": 11,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "ASTRAL",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ZOTIX",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401205,
@@ -10177,7 +10767,27 @@
     "team1-id": 12087,
     "team2-id": 13960,
     "team1score": 13,
-    "team2score": 9
+    "team2score": 9,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lazer Cats",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "REVENIX",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401363,
@@ -10189,7 +10799,57 @@
     "team1-id": 14033,
     "team2-id": 14113,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Oasis",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Oasis",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Oasis",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Diamond Dogs",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401207,
@@ -10201,7 +10861,27 @@
     "team1-id": 14182,
     "team2-id": 13999,
     "team1score": 1,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "NEXT",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401285,
@@ -10213,7 +10893,57 @@
     "team1-id": 12474,
     "team2-id": 14136,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Alliance",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Coinstep",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401102,
@@ -10225,7 +10955,27 @@
     "team1-id": 14116,
     "team2-id": 12960,
     "team1score": 0,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "ex-INOX",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Fire Flux",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401361,
@@ -10955,7 +11705,27 @@
     "team1-id": 11811,
     "team2-id": 10823,
     "team1score": 13,
-    "team2score": 11
+    "team2score": 11,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Monte",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "INFINITE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401163,
@@ -10967,7 +11737,27 @@
     "team1-id": 14180,
     "team2-id": 13683,
     "team1score": 5,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "aimclub Academy",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401313,
@@ -10979,7 +11769,27 @@
     "team1-id": 14084,
     "team2-id": 13877,
     "team1score": 1,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "LFO 10",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Noir Verse",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401100,
@@ -10991,7 +11801,57 @@
     "team1-id": 14007,
     "team2-id": 13704,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "NT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401330,
@@ -11003,7 +11863,57 @@
     "team1-id": 13667,
     "team2-id": 10087,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401162,
@@ -11015,7 +11925,27 @@
     "team1-id": 6021,
     "team2-id": 11811,
     "team1score": 13,
-    "team2score": 11
+    "team2score": 11,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401329,
@@ -11027,7 +11957,57 @@
     "team1-id": 8536,
     "team2-id": 14175,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401331,
@@ -11039,7 +12019,57 @@
     "team1-id": 9942,
     "team2-id": 4863,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401099,

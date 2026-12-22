@@ -1,5 +1,129 @@
 [
   {
+    "match-id": 2401428,
+    "url": "https://hltv.org/matches/2401428/dnk-vs-encelade-cct-2026-contenders-europe-series-12",
+    "date": null,
+    "event": "CCT 2026 Contenders Europe Series 12",
+    "team1": "DNK",
+    "team2": "ENCELADE",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "DNK",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DNK",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "DNK",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ENCELADE",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401112,
+    "url": "https://hltv.org/matches/2401112/glitch-vs-navi-junior-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Glitch",
+    "team2": "NAVI Junior",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Glitch",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Glitch",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2401111,
     "url": "https://hltv.org/matches/2401111/nt-vs-fire-flux-european-pro-league-series-11",
     "date": null,
@@ -12733,7 +12857,57 @@
     "team1-id": 12960,
     "team2-id": 11641,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401300,
@@ -12745,7 +12919,57 @@
     "team1-id": 14103,
     "team2-id": 13054,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "XMETA",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "XMETA",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "XMETA",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401305,

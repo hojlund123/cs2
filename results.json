@@ -1,5 +1,129 @@
 [
   {
+    "match-id": 2401113,
+    "url": "https://hltv.org/matches/2401113/nt-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "NT",
+    "team2": "Glitch",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "NT",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "NT",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "NT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401429,
+    "url": "https://hltv.org/matches/2401429/haze-vs-dnk-cct-2026-contenders-europe-series-12",
+    "date": null,
+    "event": "CCT 2026 Contenders Europe Series 12",
+    "team1": "Haze",
+    "team2": "DNK",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Haze",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DNK",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 1:9)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Haze",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DNK",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Haze",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DNK",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (5:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
     "match-id": 2401428,
     "url": "https://hltv.org/matches/2401428/dnk-vs-encelade-cct-2026-contenders-europe-series-12",
     "date": null,
@@ -12981,7 +13105,57 @@
     "team1-id": 13999,
     "team2-id": 12562,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "16",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "WBT Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spectre",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401301,
@@ -12993,7 +13167,57 @@
     "team1-id": 13181,
     "team2-id": 11176,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MOUZ NXT",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "22",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MOUZ NXT",
+          "score": "19",
+          "status": "lost"
+        },
+        "half_scores": "(2:10; 10:2) (10:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MOUZ NXT",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401306,

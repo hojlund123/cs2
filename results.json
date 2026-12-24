@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401424,
+    "url": "https://hltv.org/matches/2401424/elimai-vs-ww-myskill-lg-ultragear-1000-hz-cup-2026",
+    "date": null,
+    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+    "team1": "Elimai",
+    "team2": "WW",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Elimai",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Elimai",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 3:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Elimai",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401422,
     "url": "https://hltv.org/matches/2401422/luntiki-vs-ww-myskill-lg-ultragear-1000-hz-cup-2026",
     "date": null,
@@ -195,7 +257,57 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "DNK",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Elimai",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "DNK",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Elimai",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "DNK",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Elimai",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401114,
@@ -207,7 +319,87 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 3,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NAVI Junior",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401420,
@@ -219,7 +411,57 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Chaos Enforcers",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Chaos Enforcers",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Chaos Enforcers",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WW",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 4:8) (1:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401419,
@@ -231,7 +473,57 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "DEPO",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "DEPO",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DEPO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401414,

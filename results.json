@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401259,
+    "url": "https://hltv.org/matches/2401259/lynn-vision-vs-dqzs-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "Lynn Vision",
+    "team2": "DQZS",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DQZS",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DQZS",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DQZS",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401425,
     "url": "https://hltv.org/matches/2401425/y27-vs-luntiki-myskill-lg-ultragear-1000-hz-cup-2026",
     "date": null,
@@ -721,7 +783,27 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 17,
-    "team2score": 19
+    "team2score": 19,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WW",
+          "score": "17",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401412,
@@ -733,7 +815,27 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 13,
-    "team2score": 10
+    "team2score": 10,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Elimai",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401417,
@@ -745,7 +847,27 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 13,
-    "team2score": 3
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "DEPO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Chaos Enforcers",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:1)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401413,
@@ -757,7 +879,27 @@
     "team1-id": null,
     "team2-id": null,
     "team1score": 2,
-    "team2score": 13
+    "team2score": 13,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "alienn academy",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DNK",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401113,
@@ -21743,7 +21885,57 @@
     "team1-id": 12960,
     "team2-id": 14077,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400949,

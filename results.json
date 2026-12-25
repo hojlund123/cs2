@@ -1,5 +1,235 @@
 [
   {
+    "match-id": 2401407,
+    "url": "https://hltv.org/matches/2401407/nemesis-vs-y27-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "Nemesis",
+    "team2": "Y27",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nemesis",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Nemesis",
+          "score": "13",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Nemesis",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401406,
+    "url": "https://hltv.org/matches/2401406/ww-vs-luntiki-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "WW",
+    "team2": "LUNTIKI",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "WW",
+          "score": "29",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "31",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (17:19)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WW",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "WW",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401260,
+    "url": "https://hltv.org/matches/2401260/kaleido-vs-morningstar-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "Kaleido",
+    "team2": "Morningstar",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Kaleido",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Kaleido",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Kaleido",
+          "score": "12",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (0:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401262,
+    "url": "https://hltv.org/matches/2401262/the-huns-vs-wxm-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "The Huns",
+    "team2": "WXM",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "The Huns",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401261,
+    "url": "https://hltv.org/matches/2401261/5star-vs-beast-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "5star",
+    "team2": "Beast",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
     "match-id": 2401259,
     "url": "https://hltv.org/matches/2401259/lynn-vision-vs-dqzs-macemedia-void-masters-2026",
     "date": null,

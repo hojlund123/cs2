@@ -1,5 +1,191 @@
 [
   {
+    "match-id": 2401430,
+    "url": "https://hltv.org/matches/2401430/vpprodigy-vs-apg-gluck-community-rave-cup-2026",
+    "date": null,
+    "event": "GLuck Community RAVE Cup 2026",
+    "team1": "VP.Prodigy",
+    "team2": "APG",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "VP.Prodigy",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "APG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "VP.Prodigy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "APG",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "VP.Prodigy",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "APG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(10:2; 1:11)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401409,
+    "url": "https://hltv.org/matches/2401409/ww-vs-nemesis-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "WW",
+    "team2": "Nemesis",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "WW",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "WW",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WW",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401408,
+    "url": "https://hltv.org/matches/2401408/luntiki-vs-y27-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "LUNTIKI",
+    "team2": "Y27",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Y27",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401265,
     "url": "https://hltv.org/matches/2401265/dqzs-vs-kaleido-macemedia-void-masters-2026",
     "date": null,

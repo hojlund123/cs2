@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401268,
+    "url": "https://hltv.org/matches/2401268/wxm-vs-beast-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "WXM",
+    "team2": "Beast",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Beast",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Beast",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WXM",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Beast",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401267,
     "url": "https://hltv.org/matches/2401267/morningstar-vs-kaleido-macemedia-void-masters-2026",
     "date": null,
@@ -24277,7 +24339,57 @@
     "team1-id": 5995,
     "team2-id": 7020,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "G2",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "G2",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "G2",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400782,
@@ -24289,7 +24401,57 @@
     "team1-id": 10621,
     "team2-id": 4494,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "1win",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MOUZ",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MOUZ",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MOUZ",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:8)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400783,

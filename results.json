@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401267,
+    "url": "https://hltv.org/matches/2401267/morningstar-vs-kaleido-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "Morningstar",
+    "team2": "Kaleido",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Morningstar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Morningstar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Morningstar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401430,
     "url": "https://hltv.org/matches/2401430/vpprodigy-vs-apg-gluck-community-rave-cup-2026",
     "date": null,
@@ -23159,7 +23221,27 @@
     "team1-id": 8820,
     "team2-id": 14099,
     "team1score": 0,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Revenge",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "VP.Future",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401147,
@@ -23171,7 +23253,57 @@
     "team1-id": 8610,
     "team2-id": 14099,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "TulpaR",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "VP.Future",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "TulpaR",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "VP.Future",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "TulpaR",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "VP.Future",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401148,
@@ -24083,7 +24215,57 @@
     "team1-id": 11861,
     "team2-id": 11283,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Aurora",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Falcons",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Aurora",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Falcons",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Aurora",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Falcons",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400784,

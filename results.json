@@ -1,5 +1,221 @@
 [
   {
+    "match-id": 2401431,
+    "url": "https://hltv.org/matches/2401431/team-aunkere-vs-team-shadowkek-betboom-streamers-battle-season-7-finals",
+    "date": null,
+    "event": "BetBoom Streamers Battle Season 7 Finals",
+    "team1": "Team Aunkere",
+    "team2": "Team Shadowkek",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 3,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Team Aunkere",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Team Shadowkek",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Team Aunkere",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Team Shadowkek",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Team Aunkere",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Team Shadowkek",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Team Aunkere",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Team Shadowkek",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Team Aunkere",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Team Shadowkek",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 8:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401411,
+    "url": "https://hltv.org/matches/2401411/y27-vs-luntiki-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "Y27",
+    "team2": "LUNTIKI",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Y27",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Y27",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Y27",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401410,
+    "url": "https://hltv.org/matches/2401410/luntiki-vs-nemesis-cis-esports-league-cyberclash-season-3",
+    "date": null,
+    "event": "CIS Esports League CyberClash Season 3",
+    "team1": "LUNTIKI",
+    "team2": "Nemesis",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "LUNTIKI",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401268,
     "url": "https://hltv.org/matches/2401268/wxm-vs-beast-macemedia-void-masters-2026",
     "date": null,
@@ -24463,7 +24679,57 @@
     "team1-id": 4608,
     "team2-id": 12394,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BETBOOM",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Natus Vincere",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BETBOOM",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Natus Vincere",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BETBOOM",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400781,

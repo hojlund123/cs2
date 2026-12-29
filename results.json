@@ -1,5 +1,129 @@
 [
   {
+    "match-id": 2401272,
+    "url": "https://hltv.org/matches/2401272/morningstar-vs-wxm-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "Morningstar",
+    "team2": "WXM",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Morningstar",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Morningstar",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Morningstar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401271,
+    "url": "https://hltv.org/matches/2401271/5star-vs-lynn-vision-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "5star",
+    "team2": "Lynn Vision",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "5star",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "5star",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "5star",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401270,
     "url": "https://hltv.org/matches/2401270/lynn-vision-vs-wxm-macemedia-void-masters-2026",
     "date": null,
@@ -25857,7 +25981,57 @@
     "team1-id": 14103,
     "team2-id": 11609,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "XMETA",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "GenOne",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "GenOne",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:6)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401081,
@@ -25869,7 +26043,57 @@
     "team1-id": 11446,
     "team2-id": 13704,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Leo",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 1:8)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Leo",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400842,
@@ -25881,7 +26105,57 @@
     "team1-id": 14007,
     "team2-id": 14124,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "NT",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(2:10; 10:2) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401001,
@@ -25893,7 +26167,57 @@
     "team1-id": 12554,
     "team2-id": 11795,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "regain",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "regain",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "15",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "regain",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401003,
@@ -25905,7 +26229,57 @@
     "team1-id": 11336,
     "team2-id": 13729,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DETONATE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "EMPIRE",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "DETONATE",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "EMPIRE",
+          "score": "16",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "DETONATE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "EMPIRE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401000,
@@ -25917,7 +26291,57 @@
     "team1-id": 13857,
     "team2-id": 13728,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Desi Boyz",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Desi Boyz",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Iowa Stormboar",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Desi Boyz",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401080,
@@ -25929,7 +26353,57 @@
     "team1-id": 7726,
     "team2-id": 7256,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Swole Patrol",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Elusive",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Swole Patrol",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Elusive",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Swole Patrol",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Elusive",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401002,

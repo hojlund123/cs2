@@ -24927,7 +24927,57 @@
     "team1-id": 4411,
     "team2-id": 9565,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Vitality",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Vitality",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Vitality",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400696,
@@ -24939,7 +24989,57 @@
     "team1-id": 13027,
     "team2-id": 13297,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "33",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "33",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Nuclear TigeRES",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "33",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401072,
@@ -24951,7 +25051,57 @@
     "team1-id": 12960,
     "team2-id": 14001,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit Academy Green",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit Academy Green",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit Academy Green",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400844,
@@ -24963,7 +25113,57 @@
     "team1-id": 13173,
     "team2-id": 14147,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Phantom",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Phantom",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Phantom",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401028,
@@ -24975,7 +25175,57 @@
     "team1-id": 14011,
     "team2-id": 14048,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "bLight blue",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WXM",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "bLight blue",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "WXM",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "bLight blue",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(12:0; 1:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400695,
@@ -24987,7 +25237,57 @@
     "team1-id": 13683,
     "team2-id": 14142,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "WBT",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "WBT",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "WBT",
+          "score": "25",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LUNTIKI",
+          "score": "22",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (13:10)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401027,
@@ -24999,7 +25299,57 @@
     "team1-id": 13667,
     "team2-id": 14175,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401026,
@@ -25011,7 +25361,57 @@
     "team1-id": 10087,
     "team2-id": 13602,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Avengers",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Avengers",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Avengers",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Morningstar",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401025,
@@ -25023,7 +25423,57 @@
     "team1-id": 4863,
     "team2-id": 13331,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "TYLOO",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 6:6) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Kaleido",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401082,
@@ -25035,7 +25485,57 @@
     "team1-id": 13761,
     "team2-id": 13714,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Vexar",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Vexar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Vexar",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400843,
@@ -25047,7 +25547,57 @@
     "team1-id": 12604,
     "team2-id": 11446,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 4:8) (2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Johnny Speeds",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Leo",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400947,
@@ -25059,7 +25609,57 @@
     "team1-id": 14004,
     "team2-id": 14168,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "5dads",
+          "score": "12",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Zylic",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "5dads",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Zylic",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "5dads",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Zylic",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 7:5)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400945,
@@ -25071,7 +25671,57 @@
     "team1-id": 9881,
     "team2-id": 8536,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Rooster",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ground Zero",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Rooster",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Ground Zero",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Rooster",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Ground Zero",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 3:6)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400946,
@@ -25083,7 +25733,57 @@
     "team1-id": 13997,
     "team2-id": 12152,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Staqued",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Staqued",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Staqued",
+          "score": "3",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 0:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400944,
@@ -25095,7 +25795,57 @@
     "team1-id": 13686,
     "team2-id": 9942,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Abyssal",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MARKandLARRY",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Abyssal",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "MARKandLARRY",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Abyssal",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "MARKandLARRY",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400694,

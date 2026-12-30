@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401274,
+    "url": "https://hltv.org/matches/2401274/5star-vs-lynn-vision-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "5star",
+    "team2": "Lynn Vision",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "5star",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "5star",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "5star",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lynn Vision",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401273,
     "url": "https://hltv.org/matches/2401273/lynn-vision-vs-wxm-macemedia-void-masters-2026",
     "date": null,
@@ -26663,7 +26725,57 @@
     "team1-id": 14129,
     "team2-id": 12144,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "AXORFY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BESTIA",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "AXORFY",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BESTIA",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "AXORFY",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BESTIA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2400971,

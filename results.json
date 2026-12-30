@@ -1,5 +1,67 @@
 [
   {
+    "match-id": 2401273,
+    "url": "https://hltv.org/matches/2401273/lynn-vision-vs-wxm-macemedia-void-masters-2026",
+    "date": null,
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": "Lynn Vision",
+    "team2": "WXM",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Lynn Vision",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WXM",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
     "match-id": 2401272,
     "url": "https://hltv.org/matches/2401272/morningstar-vs-wxm-macemedia-void-masters-2026",
     "date": null,
@@ -26415,7 +26477,57 @@
     "team1-id": 13994,
     "team2-id": 13124,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "KODEX",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "KODEX",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "KODEX",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Marsborne",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401115,
@@ -26427,7 +26539,57 @@
     "team1-id": 6914,
     "team2-id": 11336,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Without a Roof",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DETONATE",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 0:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400972,
@@ -26439,7 +26601,57 @@
     "team1-id": 7653,
     "team2-id": 14107,
     "team1score": 1,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Isurus",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Isurus",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 3:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Isurus",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BARCA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 3:3)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2400970,

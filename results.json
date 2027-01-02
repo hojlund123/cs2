@@ -1,5 +1,203 @@
 [
   {
+    "match-id": 2401439,
+    "url": "https://hltv.org/matches/2401439/big-vs-1113-res-showdown-5-europe-blast-premier-rising-event",
+    "date": null,
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": "BIG",
+    "team2": "1113",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "BIG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "1113",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "BIG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "1113",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BIG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "1113",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401434,
+    "url": "https://hltv.org/matches/2401434/tyloo-vs-madlikewizards-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "date": null,
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": "TYLOO",
+    "team2": "madlikewizards",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "madlikewizards",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "madlikewizards",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "madlikewizards",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401433,
+    "url": "https://hltv.org/matches/2401433/5star-vs-the-huns-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "date": null,
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": "5star",
+    "team2": "The Huns",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "5star",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "The Huns",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "5star",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "The Huns",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "5star",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "The Huns",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401432,
+    "url": "https://hltv.org/matches/2401432/chinggis-warriors-vs-avengers-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "date": null,
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": "Chinggis Warriors",
+    "team2": "Avengers",
+    "team1-id": null,
+    "team2-id": null,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
     "match-id": 2401274,
     "url": "https://hltv.org/matches/2401274/5star-vs-lynn-vision-macemedia-void-masters-2026",
     "date": null,
